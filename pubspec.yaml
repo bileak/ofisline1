@@ -1,0 +1,83 @@
+name: ofisline
+description: "Bakim Onarım Takip"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  firebase_core: ^4.4.0
+  firebase_auth: ^6.1.4
+  cloud_firestore: ^6.1.2
+  firebase_storage: ^13.1.0
+  # Veritabanı ve yerel depolama
+  http: ^1.6.0
+  image_picker: ^1.2.1
+  firebase_messaging: ^16.1.2
+  flutter_local_notifications: ^16.3.0
+  sqflite: ^2.4.2
+  shared_preferences: ^2.5.4
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  timezone: ^0.9.0
+  # Kimlik doğrulama ve güvenlik
+  flutter_secure_storage: ^10.0.0
+  local_auth: ^3.0.0
+  permission_handler: ^12.0.1
+  # Sensör ve donanım erişimi
+  sensors_plus: ^7.0.0
+  connectivity_plus: ^7.0.0
+
+  # UI ve state yönetimi
+  provider: ^6.1.5+1
+  intl: ^0.20.2
+  flutter_form_builder: ^10.3.0+2
+  form_builder_validators: ^11.3.0
+
+  # QR/Barkod okuma (Zimmet işlemleri için)
+  mobile_scanner: ^7.2.0
+
+  # Grafik ve görselleştirme (Sensör verileri için)
+  fl_chart: ^1.1.1
+
+  # Windows masaüstü için ek paketler
+  window_manager: ^0.5.1
+  tray_manager: ^0.5.2
+  system_tray: ^2.0.3
+  desktop_window: ^0.4.2
+
+  # PDF oluşturma (Raporlar için)
+  pdf: ^3.11.3
+  printing: ^5.14.2
+
+  # Excel export
+  excel: ^3.0.0
+  file_picker: ^10.3.10
+
+  # Bildirimler
+  #flutter_local_notifications: ^20.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Varsayılan ikon ve görseller
+  assets:
+    - assets/icons/
+    - assets/images/
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Roboto-Italic.ttf
+          style: italic
